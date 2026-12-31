@@ -1,28 +1,51 @@
 <div align="center">
-    <img src="https://avatars3.githubusercontent.com/u/46326568?s=400&amp;u=15e4a4988014780288d30ffb969fd1569fec23e6&amp;v=4" width="128px" style="max-width:100%;">
-    <h1>PreMiD Presences</h1>
+  <a href="https://atomic.radio"><img src=".github/assets/readme-banner.png" alt="atomicradio. The future of radio is here." width="100%" /></a>
+  <br /><br />
+  <p>Our fork of the PreMiD Activities.<br />Show what you're listening to on atomicradio in your Discord status.</p>
+  <p>
+    <a href="https://premid.app/library/atomicradio"><strong>Get the presence</strong></a>&nbsp;&nbsp;·&nbsp;
+    <a href="https://atomic.radio">atomic.radio</a>&nbsp;&nbsp;·&nbsp;
+    <a href="https://premid.app">PreMiD</a>&nbsp;&nbsp;·&nbsp;
+    <a href="https://discord.gg/ZvYGRS57cs">Discord</a>
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/PreMiD-Activity-212325?style=flat-square&logo=discord&logoColor=a9f923&labelColor=131517" alt="PreMiD Activity" />
+    <img src="https://img.shields.io/badge/Language-TypeScript-212325?style=flat-square&logo=typescript&logoColor=a9f923&labelColor=131517" alt="Language: TypeScript" />
+    <img src="https://img.shields.io/badge/License-MPL%202.0-212325?style=flat-square&logo=mozilla&logoColor=a9f923&labelColor=131517" alt="License: MPL 2.0" />
+  </p>
 </div>
 
-This repository contains the source code of all Presences that are available in [PreMiD's Store](https://premid.app/store). If you wish to add your Presence or update one, open a Pull Request.
+## What this is
 
-<div align="left">
-    <a target="_blank" href="https://discord.premid.app/" title="Join our Discord!">
-        <img  src="https://discordapp.com/api/guilds/493130730549805057/widget.png?style=banner2" height="76px" draggable="false" alt="Join our Discord!">
-    </a>
-</div>
+[PreMiD](https://premid.app) shows what you're doing in your browser as your Discord status. This repository is our fork of [PreMiD/Activities](https://github.com/PreMiD/Activities), the collection of all activities in the PreMiD store. We use it to send changes to the atomicradio presence to PreMiD as pull requests.
 
----
+The presence itself lives in PreMiD's repository, in [`websites/A/atomicradio`](https://github.com/PreMiD/Activities/tree/main/websites/A/atomicradio).
 
-## Getting started
+## The atomicradio presence
 
-Please refer to our [documentation](https://docs.premid.app/dev/presence) to get started.
+While you listen on [atomic.radio](https://atomic.radio), your Discord status shows:
 
----
+- the title, artist and cover of the current track
+- the space you're listening to
+- how far the track has played
+- a **Listen** button that opens the space for your friends
 
-## Translator Tool
+Anywhere else on the site, it shows that you're browsing.
 
-Translate Presences by using `npx pmd` (or your package manager of choice).
+To use it, install [PreMiD](https://premid.app/downloads) and add [atomicradio](https://premid.app/library/atomicradio) from the store.
 
-## Committing
+## Making changes
 
-This repository strictly enforces the use of commitlint. For more information read the [Commit Convention guide](./.github/COMMIT_CONVENTION.md)
+1. Sync this fork with [PreMiD/Activities](https://github.com/PreMiD/Activities) on GitHub.
+2. Create a branch for your change.
+3. Edit `websites/A/atomicradio/presence.ts` and raise the `version` in `metadata.json`.
+4. Follow the [PreMiD documentation](https://docs.premid.app) and the [commit convention](.github/COMMIT_CONVENTION.md).
+5. Open a pull request to PreMiD/Activities.
+
+## Community
+
+Reach the team on the [official Discord server](https://discord.gg/ZvYGRS57cs), or see the [open positions](https://atomic.radio/apply) if you want to contribute.
+
+## License
+
+[Mozilla Public License 2.0](LICENSE), like the PreMiD repository this fork is based on.
